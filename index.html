@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>視覺心理學期末練習</title>
+<meta name="claude:search" content="視覺心理學期末考 20 題的答題練習網站。先自己寫簡答，再對照參考答案與得分重點，角落有戴灰帽子和黑框眼鏡、拿麥克風的番茄老師吉祥物，點他會說一個小知識和課堂例子，也會幫忙加油打氣。也有 20 題選擇題、全部答案總覽，以及依主題整理簡報重點與比較表的複習寶典。紅色題目區配青綠色答案區，像補色殘像。Visual psychology final exam practice, flashcards, quiz.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1716);--ink:light-dark(#141414,#f1f4f3);--soft:light-dark(#575757,#a9b8b5);--line:light-dark(#d5d5d5,#33423f);--red:light-dark(#d81e1e,#a81414);--teal:light-dark(#d2f3ee,#0f3833);--deep:light-dark(#00695f,#6fe0d2);--ondeep:light-dark(#fff,#06201d);--redink:light-dark(#c01515,#ff8f86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.in{max-width:1000px;margin:auto;padding-inline:max(4vw,16px)}
+h1,h2,h3,p,ul{margin:0}[hidden]{display:none!important}
+button{font:inherit;font-weight:700;min-height:44px;padding:6px 18px;border:2px solid currentColor;border-radius:6px;background:none;color:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+button.go{background:var(--deep);border-color:var(--deep);color:var(--ondeep)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header .in{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-block:14px}
+header h1{font-size:20px;font-weight:900;line-height:1.3}header p{font-size:14px;color:var(--soft)}
+nav{display:flex;gap:4px}nav button{border-color:transparent;padding-inline:12px;white-space:nowrap}@media(max-width:420px){nav{gap:0}nav button{padding-inline:8px;font-size:15px}}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+</style>
+<header><div class="in">
+<div><h1>視覺心理學期末練習</h1><p>期末筆試 12/24（四）・老師給的 20 題</p></div>
+<nav aria-label="練習方式"><button id="t-book" aria-pressed="false">複習寶典</button><button id="t-write" aria-pressed="true">簡答</button><button id="t-quiz" aria-pressed="false">選擇題</button><button id="t-all" aria-pressed="false">全部答案</button></nav>
+</div></header>
+
+<main>
+<section id="v-write">
+<style>
+.ask{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.ask .in{position:relative;padding-block:clamp(24px,4vw,44px);min-height:230px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.ask>svg{position:absolute;right:-90px;top:-70px;width:400px;height:400px;opacity:.28}
+.ask h2{font-size:clamp(28px,5vw,46px);font-weight:900;line-height:1.25;max-width:19em;text-wrap:balance}
+.ask p{font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px;padding-block:14px 4px}
+.grid button{padding:0;border:2px solid var(--line);font-size:14px}
+.grid .ok{background:var(--deep);border-color:var(--deep);color:var(--ondeep)}
+.grid .no{border-color:var(--redink);color:var(--redink)}
+.grid [aria-current]{outline:3px solid var(--ink);outline-offset:1px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(10,minmax(0,1fr))}.ask>svg{opacity:.18}}
+.bar{justify-content:space-between;font-size:14px;color:var(--soft);padding-bottom:18px}
+.bar label{display:flex;gap:8px;align-items:center;min-height:44px;cursor:pointer}.bar input{width:20px;height:20px;accent-color:var(--deep)}
+.work{padding-bottom:28px}.work>label{font-weight:700;display:block;margin-bottom:6px}
+textarea{width:100%;min-height:150px;resize:vertical;font:inherit;padding:14px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);margin-bottom:12px}
+</style>
+<div class="ask"><svg viewBox="0 0 400 400" aria-hidden="true" fill="none" stroke="#fff" stroke-width="9"><circle cx="200" cy="200" r="190"/><circle cx="204" cy="204" r="162"/><circle cx="209" cy="207" r="134"/><circle cx="214" cy="208" r="106"/><circle cx="218" cy="207" r="78"/><circle cx="221" cy="205" r="50"/><circle cx="222" cy="203" r="22" fill="#fff"/></svg>
+<div class="in"><p id="num">第 1 題</p><h2 id="ques">什麼是視覺心理學？（請用一句話描述）</h2></div></div>
+<div class="in">
+<div class="grid" id="grid" aria-label="選題"></div>
+<div class="row bar"><span id="prog"></span><label><input type="checkbox" id="only">只練還沒會的</label></div>
+<div class="work"><label for="ans">先不看答案，寫寫看</label>
+<textarea id="ans" placeholder="照考試的方式寫，關鍵詞有寫到會自動幫你打勾"></textarea>
+<div class="row"><button class="go" id="show">對答案</button><button id="prev">上一題</button><button id="next">下一題</button><button id="rand">隨機一題</button></div></div>
+</div>
+<style>
+.key{background:var(--teal);padding-block:clamp(24px,4vw,44px)}
+.key h3{font-size:22px;font-weight:900;margin-bottom:8px}
+.model{font-size:19px;line-height:1.75;font-weight:500;max-width:38em;margin-bottom:24px}
+.pts{list-style:none;padding:0;display:grid;gap:4px;margin-bottom:8px}
+.pts label{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;padding:8px 0;cursor:pointer;border-top:1px solid color-mix(in srgb,var(--deep) 35%,transparent)}
+.pts input{width:22px;height:22px;margin:3px 0;accent-color:var(--deep)}
+.note{font-size:15px;max-width:44em;margin-block:10px}.note.warn{font-weight:700;color:var(--redink)}
+.fig{background:#fff;color:#141414;border-radius:6px;padding:16px;margin-block:18px;max-width:560px}
+.fig svg{display:block;width:100%;height:auto}.fig figcaption{font-size:14px;margin-top:10px}
+.t{display:grid;grid-template-columns:7em minmax(0,1fr) 6em;gap:10px;align-items:center;font-size:14px;margin-block:6px}.t i{display:block;height:18px;background:#d81e1e;border-radius:2px}
+.st{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:30px;font-weight:900;line-height:1.3}
+.key .row{margin-top:20px}
+</style>
+<div class="key" id="key" hidden><div class="in"><div id="keybody"></div>
+<div class="row"><button class="go" id="ok">會了，下一題</button><button id="no">還不熟，下一題</button></div></div></div>
+</section>
+
+<section id="v-quiz" hidden>
+<style>
+.opts{display:grid;gap:10px;padding-block:24px}
+.opts button{text-align:start;font-weight:500;padding:12px 16px;border-color:var(--line)}
+.opts button:disabled{cursor:default;color:inherit;opacity:1}
+.opts .right{background:var(--teal);border-color:var(--deep);font-weight:700}.opts .wrong{border-color:var(--redink);color:var(--redink)}
+.fb{padding-bottom:36px}.fb p{margin-bottom:14px;max-width:42em}
+.miss{padding-left:1.2em;margin-bottom:18px}
+</style>
+<div class="ask"><div class="in"><p id="qn"></p><h2 id="qq"></h2></div></div>
+<div class="in"><div class="opts" id="opts"></div><div class="fb" id="fb" aria-live="polite"></div></div>
+</section>
+
+<section id="v-book" hidden>
+<style>
+.jump{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.jump .in{display:flex;gap:4px;overflow-x:auto;padding-block:6px}.jump button{flex:none;border-color:transparent;font-size:15px;padding-inline:12px}
+#book section{padding-block:32px;scroll-margin-top:60px}#book section:nth-child(even){background:var(--teal)}
+#book h2{font-size:clamp(24px,3.4vw,32px);font-weight:900;line-height:1.3}#book .wk{font-size:14px;margin-bottom:14px}
+#book dl{margin:0}#book dl>div{display:grid;grid-template-columns:10.5em minmax(0,1fr) auto;gap:4px 18px;padding-block:12px;border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent);align-items:start}
+#book dt{font-weight:900}#book dd{margin:0;max-width:42em}
+.lnk{font-size:14px;padding:4px 12px;color:var(--redink)}
+#book table{width:100%;border-collapse:collapse;margin-block:8px 20px;table-layout:fixed}#book caption{text-align:start;font-weight:900;font-size:18px;padding-block:10px 6px}
+#book th,#book td{text-align:start;vertical-align:top;padding:8px 10px 8px 0;border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}#book th:first-child{width:24%}
+@media(max-width:640px){#book dl>div{grid-template-columns:minmax(0,1fr) auto}#book dd{grid-column:1/-1;grid-row:2}#book table{font-size:15px}}
+</style>
+<div class="ask"><div class="in"><p>12 份簡報的重點，依主題排好</p><h2>複習寶典</h2><p>有「練第 N 題」的就是老師 20 題裡的題目，先背這些。</p></div></div>
+<div class="jump"><div class="in" id="jump"></div></div>
+<div id="book"></div>
+</section>
+
+<section id="v-all" hidden>
+<style>
+#all article{padding-block:24px;border-bottom:1px solid var(--line)}#all h3{font-size:20px;font-weight:900;line-height:1.4;margin-bottom:6px}
+#all p{max-width:44em}#all ul{padding-left:1.3em;margin-top:8px}#all small{font-size:14px;color:var(--soft)}
+</style>
+<div class="in" id="all"></div>
+</section>
+</main>
+<style>footer{font-size:14px;color:var(--soft);padding-block:28px 215px}footer p{max-width:50em;margin-bottom:12px}</style>
+<footer><div class="in"><p>答案依張家銘老師第 1–14 週簡報整理改寫，每題標出出處。第 20 題在平台上的簡報裡找不到，是用一般心理學的說法補的，請以 12/17 上課內容為準。番茄老師的「比如說」大多用簡報裡的例子改寫，第 20 題和加油的話除外。作答紀錄只存在這台裝置的瀏覽器。</p><div class="row"><button id="reset">清除所有紀錄</button><span id="sure" hidden class="row">確定嗎？清掉就回不來了 <button id="yes">清除</button><button id="nope">取消</button></span></div></div></footer>
+
+<style>
+#tom{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:12px;z-index:5;display:flex;flex-direction:column;align-items:flex-end;gap:8px;pointer-events:none}
+#tom>*{pointer-events:auto}
+#tom{bottom:4px;gap:4px}
+#face{padding:0;border:0;width:176px;height:189px;position:relative;border-radius:40px 40px 0 0}
+#face svg{display:block;width:100%;height:100%;overflow:visible}
+#say{color-scheme:light;color:#4a1c1a;width:min(340px,calc(100vw - 24px));max-height:calc(100vh - 215px);overflow:auto;background:#fffdf7;border-radius:24px 24px 4px 24px;padding:18px;box-shadow:0 3px 0 #b9a79c,0 8px 28px #0003}
+#say p{margin-bottom:10px;line-height:1.6}#say b{display:block;color:#c5281c;font-size:21px;font-weight:900}#say .row{gap:8px}#say button{padding:4px 12px;font-size:15px}
+#call{background:var(--bg);font-size:14px}
+@media(max-width:600px){#face{width:116px;height:125px}}#call{margin-bottom:12px}
+</style>
+<aside id="tom" aria-label="番茄老師">
+<div id="say" hidden><div id="talk" aria-live="polite"></div><div class="row"><button class="go" id="more">再說一個</button><button id="topic" hidden></button><button id="hush">關閉</button><button id="pep">幫我加油</button><button id="bye">讓老師休息</button></div></div>
+<button id="face" aria-label="番茄老師，點我聽一個小知識">
+<svg viewBox="-30 10 945 1015" aria-hidden="true">
+<defs><linearGradient id="gs"><stop offset="0" stop-color="#9b9ca1"/><stop offset="1" stop-color="#77787d"/></linearGradient>
+<linearGradient id="ge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93402f"/><stop offset="1" stop-color="#5c2c29"/></linearGradient>
+<linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e97f7e"/><stop offset="1" stop-color="#ffb2ae"/></linearGradient>
+<clipPath id="ct"><path d="M462 674Q500 676 521 660Q541 674 580 672V760H462Z"/></clipPath></defs>
+<g id="all0"><path d="M419 880L413 1000L375 1005M569 880L575 1000L613 1005" fill="none" stroke="#883422" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="body"><g id="rb" transform="matrix(-1 0 0 1 884 0)"><path id="rf" fill="none" stroke="#883422" stroke-width="17" stroke-linecap="round"/><g id="rs"><path d="M-19 16Q-18 0 0 0Q20 0 21 16L29 84L-28 84Z" fill="url(#gs)"/><path d="M-26 75L27 75" stroke="#e3e4e7" stroke-width="3" stroke-dasharray="8 5"/></g></g>
+<path d="M480 792Q690 780 806 634L790 700L600 806Z" fill="#696a6f"/>
+<image href="teacher.webp" width="884" height="904"/>
+<g id="eyes"><g id="e1"><ellipse rx="14" ry="17" fill="url(#ge)"/></g><g id="e2"><ellipse rx="14" ry="17" fill="url(#ge)"/></g></g>
+<path id="grin" d="M364 594Q386 556 407 594M612 588Q634 550 655 588" fill="none" stroke="#743a30" stroke-width="9" stroke-linecap="round" visibility="hidden"/>
+<g clip-path="url(#ct)"><rect id="ton" x="483" y="600" width="75" height="122" rx="37" fill="url(#gt)" stroke="#fbd6d0" stroke-width="2.5"/></g>
+<path id="lf" fill="none" stroke="#883422" stroke-width="17" stroke-linecap="round"/><g id="ls"><path d="M-19 16Q-18 0 0 0Q20 0 21 16L29 84L-28 84Z" fill="url(#gs)"/><path d="M-26 75L27 75" stroke="#e3e4e7" stroke-width="3" stroke-dasharray="8 5"/></g>
+<g id="mic"><image href="mic.webp" x="405" y="665" width="430" height="205"/><path d="M784 722L717 803" stroke="#883422" stroke-width="17"/><circle cx="717" cy="803" r="16" fill="#883422"/><g transform="translate(788 645) rotate(3)"><path d="M-19 16Q-18 0 0 0Q20 0 21 16L29 84L-28 84Z" fill="url(#gs)"/><path d="M-26 75L27 75" stroke="#e3e4e7" stroke-width="3" stroke-dasharray="8 5"/></g></g>
+</g></g></svg></button>
+<button id="call" hidden>叫番茄老師</button>
+</aside>
+
+<script>
+{
+// q 題目, w 出處, s 參考答案, p 得分重點[文字, 關鍵詞], n 補充, f 圖, m 選擇題[題目, 正解, 錯, 錯, 錯]
+const Q=[
+{q:'什麼是視覺心理學？（請用一句話描述）',w:'第 1 週',s:'視覺心理學是研究「大腦如何將眼睛看到的東西，轉換成有意義的知覺」的學問。',
+p:[['主角是大腦，不只是眼睛',['大腦']],['眼睛看到的東西（視覺刺激）',['眼睛','看到','視覺刺激','訊息']],['轉換成有意義的知覺',['有意義','知覺','意義','解讀','解釋']]],
+n:'可以加一句「看見不等於注意到」（大猩猩實驗），說明知覺是大腦處理的結果。',
+m:['哪一句最符合視覺心理學的定義？','大腦如何將看到的東西轉換成有意義的知覺','眼睛如何將光線折射後聚焦在視網膜上','設計師如何將品牌理念轉換成視覺圖像','人們如何在團體中受到他人行為的影響']},
+{q:'視覺心理學跟認知心理學的關係？（請用一句話描述）',w:'第 1 週',s:'視覺是認知的第一步，而認知解釋了視覺處理的過程。',
+p:[['視覺是認知的第一步',['第一步','起點','開始','入口']],['認知解釋視覺處理的過程',['解釋','處理過程','處理的過程']]],
+n:'兩者是一前一後的關係：先有視覺輸入，再由認知（注意、記憶、語言、知識）解釋它。',
+m:['視覺與認知的關係，哪個說法正確？','視覺是認知的第一步，認知解釋視覺處理過程','認知是視覺的第一步，視覺解釋認知處理過程','視覺與認知各自獨立運作，彼此並不互相影響','視覺只負責情緒反應，認知只負責動作的輸出']},
+{q:'什麼是視覺心理學上的「定錨效應」？',w:'第 2 週',f:'ebb',s:'人在做判斷時，會受到最先接收到的訊息（錨點）影響，不論這個訊息正不正確，後續的判斷都會往它靠攏。例如先看到原價 5000 元，再看到特價 2000 元，就會覺得很便宜。',
+p:[['受到「第一個」訊息影響',['第一','最先','最初','先看到','一開始','錨']],['影響後續的判斷',['判斷','決定','估計','評估']],['不論訊息對錯都會影響',['對錯','正確','不論','無論']],['舉例：原價／特價、大小比較、數值估計',['原價','特價','例如','價格','大小']]],
+n:'由 Tversky 與 Kahneman 在 1974 年提出。視覺上會出現在大小、亮度與顏色、數值估計。',
+m:['下列哪個是定錨效應？','先看到原價 5000，再看特價 2000 就覺得便宜','盯著紅色圖案很久後，看白牆出現青綠色','文字寫「紅」卻用藍色印刷，唸顏色變慢','專心數傳球次數，沒發現大猩猩走過畫面']},
+{q:'什麼是由上而下（內在）跟由下而上（外在）的認知過程？',w:'第 2 週',s:'由上而下是內在驅動：用已有的知識、經驗、期望或目標去引導並解釋看到的東西，例如一眼認出熟人。由下而上是外在驅動：從外界的感官訊息出發，一步步組合成完整的認識，例如辨認陌生人的臉。',
+p:[['由上而下：內在，靠知識、經驗、期望、目標',['經驗','知識','期望','目標']],['由下而上：外在，從感官訊息（刺激）開始',['感官','刺激','外在訊息','外界']],['由下而上是逐步建構',['逐步','一步','建構','組合','細節']],['舉例：熟悉的臉／陌生的臉',['熟','陌生','一見鍾情','日久生情']]],
+n:'老師的記法：一見鍾情是由上而下，日久生情是由下而上。',
+m:['把「Happy pirthday」自動讀成「Happy birthday」，屬於？','由上而下，因為用經驗與期望去解釋','由下而上，因為逐一核對每個字母','感覺適應，因為刺激持續沒有變化','晚期過濾，因為訊息在反應前被濾掉']},
+{q:'視覺心理學中的格式塔原則有哪 7 個？',w:'第 3 週',s:'格式塔的核心是「整體大於部分之和」。7 個原則是：接近性、相似性、連續性、閉合性、對稱與秩序、共同命運、圖地關係。',
+p:[['接近性：距離近的看成一組',['接近','鄰近']],['相似性：形式相似代表功能相似',['相似']],['連續性：排列會引導視線',['連續']],['閉合性：大腦會補完缺口',['閉合','封閉']],['對稱與秩序：降低理解負擔',['對稱','秩序']],['共同命運：一起動的看成一組',['共同命運','共同動作']],['圖地關係：分出主角與背景（魯賓之杯）',['圖地','圖與地','主體與背景']]],
+n:'口訣：近、似、連、閉、對、共、圖。',
+m:['哪一項不是第 3 週列出的格式塔 7 原則？','定錨與調整','對稱與秩序','共同的命運','圖與地關係']},
+{q:'視覺認知過程的五個步驟？每個步驟大約的時間？',w:'第 4 週（步驟）、第 5 週（時間）',f:'time',s:'一、視覺輸入 0.01–0.2 秒；二、感知處理 0.2–0.5 秒；三、注意選擇 0.2–0.5 秒；四、意義建構 0.5–1 秒；五、記憶與回應 0.5–3 秒。',
+p:[['視覺輸入 0.01–0.2 秒',['視覺輸入','輸入']],['感知處理 0.2–0.5 秒：形狀、顏色、動態',['感知']],['注意選擇 0.2–0.5 秒：挑出重要的',['注意']],['意義建構 0.5–1 秒：結合經驗與文化',['意義']],['記憶與回應 0.5–3 秒：判斷與情感',['記憶','回應']],['時間數字有寫出來',['0.01','0.2','0.5']]],
+n:'數字這樣記：第二、三步一樣是 0.2–0.5；後兩步都從 0.5 開始，分別到 1 和 3。',
+m:['視覺認知五步驟的正確順序是？','輸入→感知處理→注意選擇→意義建構→記憶與回應','輸入→注意選擇→感知處理→記憶與回應→意義建構','輸入→意義建構→感知處理→注意選擇→記憶與回應','輸入→感知處理→意義建構→注意選擇→記憶與回應']},
+{q:'視覺認知過程中，一張好的海報設計可以分為哪三個階段？',w:'第 5 週',s:'一、2 秒的第一印象：馬上抓住目光、看懂主題。二、10 秒的短暫停留：看到時間、地點等主要資訊。三、1 分鐘的深入閱讀：了解細節內容。',
+p:[['2 秒：第一印象，傳達主題',['2秒','兩秒','二秒','第一印象']],['10 秒：短暫停留，主要資訊（時間、地點）',['10秒','十秒','停留']],['1 分鐘：深入閱讀，細節',['1分鐘','一分鐘','60秒','深入']]],
+n:'第 8 週期中海報的說明也是用 2／10／60 秒，可以拿自己的海報當例子。',
+m:['觀眾停留約 10 秒時，海報應該讓他得到什麼？','時間、地點等主要資訊','完整的活動細節與說明','只有色彩帶來的第一印象','設計者的創作背景故事']},
+{q:'視覺上的「感覺適應」是什麼？',w:'第 5 週',s:'感覺適應是指持續接受相同刺激時，感官的敏感度會逐漸降低。視覺上的例子有：盯著圖太久圖案變模糊或消失、暗適應、明適應、補色殘像，以及戴新眼鏡後慢慢習慣。',
+p:[['持續接受相同的刺激',['持續','相同刺激','同樣的刺激','長時間','一直']],['敏感度降低',['敏感度','敏感','降低','遲鈍','減弱']],['舉例：暗適應／明適應',['暗適應','明適應']],['舉例：補色殘像、圖案消失、眼鏡適應',['殘像','補色','消失','模糊','眼鏡']]],
+n:'暗適應靠桿狀細胞，要幾分鐘；明適應只要數十秒。設計例子：APP 紅點看久了沒感覺，所以要變化提醒方式。別和「習慣」混淆：適應是感覺與生理層面，習慣是認知層面。',
+m:['感覺適應的關鍵特徵是？','相同刺激持續出現，敏感度降低','不同刺激同時出現，互相干擾','第一個訊息出現後，影響判斷','刺激消失之後，記憶逐漸增強']},
+{q:'什麼是「感覺閾值」？什麼是「絕對閾值」？什麼是「差異閾值」？',w:'第 6 週',s:'感覺閾值是能夠偵測到刺激的最低強度。絕對閾值是剛好能察覺刺激存在的最小量，例如黑暗中看到 50 公尺外的燭光。差異閾值是剛好能察覺兩個刺激不同的最小變化量，例如 1200 元降到 1180 元沒感覺，降到 799 元就有感。',
+p:[['感覺閾值：偵測到刺激的最低強度',['最低強度','最低','最小強度']],['絕對閾值：從「沒有」到「剛好察覺」',['存在','剛好察覺','剛好能','有沒有']],['差異閾值：察覺「不同」的最小改變量（JND）',['差異','改變量','變化量','不同']],['舉例：燭光、降價、Logo 改版',['蠟燭','燭','降價','Logo','logo','799','價格']]],
+n:'韋伯－費希納定律可以理解為差異閾值。Logo 小改版低於差異閾值，維持熟悉感；大改版超過它，傳達品牌轉型。',
+m:['Logo 微調後大家幾乎沒發現，代表改變量？','低於差異閾值','低於絕對閾值','高於差異閾值','等於感覺適應']},
+{q:'什麼是「知覺的選擇」？',w:'第 10 週',s:'知覺的選擇是指我們不會接收所有訊息，而是受過去經驗與心理傾向（心向）影響，在刺激出現前就有預設的準備，選擇性地注意並解釋某些部分。目標浮現時，背景就會被抑制。',
+p:[['受經驗影響',['經驗']],['受心理傾向（心向）影響，事先有預設',['心向','傾向','預設','準備','期待']],['選擇性注意某些部分，其他變背景',['選擇','背景','抑制','忽略']],['舉例：圖地反轉（燭台／側臉）',['燭台','側臉','人臉','圖地','反轉']]],
+n:'起始注意點不同，解釋就不同。較容易被看成「圖」的：位在視野下方、對稱、較小、垂直或水平、較有意義。',
+m:['看燭台／側臉圖時，為什麼每次只看到一種？','目標浮現時，背景會被抑制','兩種圖案的亮度完全相同','眼睛的盲點遮住了另一半','大腦只能記住一種顏色']},
+{q:'什麼是「知覺恆常性」？',w:'第 10 週',f:'ponzo',s:'知覺恆常性是指即使距離、角度或光線改變，使眼睛接收到的影像不同，我們仍會穩定地認為物體的特性沒有改變。例如人走遠了影像變小，我們仍知道他的身高沒變。',
+p:[['距離、角度、光線等條件改變',['距離','角度','光線','環境']],['知覺到的特性仍然穩定不變',['不變','穩定','恆常','一樣','沒有改變','沒變']],['類型：形狀、大小、色彩、亮度、方向等',['形狀','大小','色彩','顏色','亮度']]],
+n:'過度補償就會變成錯覺，例如鐵軌錯覺（龐佐）、繆勒－萊爾錯覺。',
+m:['門打開時視網膜上是梯形，我們仍覺得門是長方形，這是？','形狀恆常性','大小恆常性','亮度恆常性','色彩恆常性']},
+{q:'什麼是主視眼？主視眼在視覺心理學上的影響？',w:'第 11 週',s:'主視眼是大腦在定位與聚焦時主要依賴的那隻眼睛，約 65–70% 的人是右眼。它會影響：空間知覺與深度判斷、注意焦點、圖像構圖偏好、左右視野的處理差異，以及身體的協調與視動整合。',
+p:[['大腦定位與聚焦主要依賴的眼睛',['依賴','定位','聚焦','主要']],['影響空間知覺與深度判斷',['空間','深度']],['影響注意焦點',['注意','焦點']],['影響圖像構圖偏好',['構圖','偏好']],['影響左右視野處理差異（雙眼競爭）',['左右','視野','競爭']],['影響身體協調與視動整合',['協調','視動','手眼']]],
+n:'測法：雙手圍成小圈看遠處物體，輪流閉眼，物體還留在圈內的那隻就是主視眼。應用：瞄準、攝影、駕駛。',
+m:['關於主視眼，哪個說法正確？','約 65–70% 的人主視眼是右眼','約 65–70% 的人主視眼是左眼','主視眼是視力度數比較好的眼睛','主視眼只影響顏色而不影響空間']},
+{q:'請解釋「立體視野」在平面設計上的應用？',w:'第 11 週',s:'立體視野是雙眼視野重疊的區域，大腦藉由兩眼影像的差異判斷深度與距離。平面設計雖然只有二維，仍可以用透視、層次、陰影等手法，在畫面上創造深度與立體感，引導觀眾的視線。',
+p:[['立體視野：雙眼重疊，獲得深度與距離',['雙眼','兩眼','重疊']],['深度與立體感',['深度','立體感','空間感']],['透視',['透視','遠近']],['層次（前後重疊、大小）',['層次','前景','前後']],['陰影',['陰影','光影']]],
+n:'老師舉的比較：鴿子視野約 300 度但立體視野最小，人的立體視野最大。',
+m:['下列哪組手法最能在平面上做出立體感？','透視、層次、陰影','留白、對齊、字距','單色、置中、框線','重複、網格、條列']},
+{q:'什麼是視覺設計上的「整體優先」與「局部優先」？',w:'第 12 週',f:'nav',s:'整體優先是先看到整體結構與輪廓，再看細節，適合網頁網格、品牌識別與資訊複雜的版面。局部優先是先被細節吸引，再整合成整體，適合圖標、插畫與微互動。',
+p:[['整體優先：先整體、後細節',['先整體','先看到整體','輪廓','結構','先看整體']],['局部優先：先細節、後整體',['先細節','先看到細節','先局部','細節']],['整體優先的優點／應用：一致、有層級；網頁、品牌、海報',['網頁','網格','品牌','一致','層級','海報']],['局部優先的優點／應用：有特色、多變化；圖標、插畫、微互動',['圖標','插畫','微互動','特色','創意','icon']]],
+n:'小字排成大 H 的例子：排得密就先看到大 H（整體），排得鬆就先看到一個個小字（局部）。',
+m:['許多小字母密集排成大 H，多數人先看到大 H，這是？','整體優先','局部優先','視覺後效','特徵比對']},
+{q:'請解釋「完形原則」？',w:'第 12 週',f:'prox',s:'完形原則是指大腦會自動把零散的視覺元素組織成有意義的整體，也就是「整體大於部分之和」。第 12 週列出的原則有：圖地、相似、連續、封閉、接近、共同動作、有意義。',
+p:[['大腦自動組織零散元素',['自動','組織','組合','零散']],['成為有意義的整體／整體大於部分之和',['整體']],['列出原則：圖地、相似、連續',['圖地','相似','連續']],['列出原則：封閉、接近',['封閉','閉合','接近']],['列出原則：共同動作、有意義',['共同動作','共同命運','有意義原則']],['舉例：FedEx 箭頭、家樂福的 C、NVIDIA',['FedEx','箭頭','家樂福','NVIDIA','色盲']]],
+n:'和第 5 題的格式塔是同一套理論。差別在清單：第 3 週有「對稱與秩序」，第 12 週換成「有意義」，另外還提到「簡明易懂」。',
+m:['FedEx 標誌中藏著箭頭，主要運用了哪個原則？','圖地原則','連續原則','接近原則','共同動作']},
+{q:'請解釋「似動現象」？',w:'第 12 週',s:'似動現象是指物體其實是靜止的，看起來卻像在動。當分離的靜止刺激依序快速呈現時，大腦會把它們知覺為連續的運動，例如跑馬燈與翻頁動畫。',
+p:[['實際上是靜止的',['靜止','沒有動','不動','沒動']],['看起來卻在動',['在動','運動','移動','動態']],['分離刺激依序呈現，被知覺為連續',['依序','連續','快速','先後']],['舉例：跑馬燈、並列的火車、閃卡',['跑馬燈','火車','閃卡','動畫','電影']]],
+n:'海報應用：「灌籃前」的畫面比「灌籃瞬間」更有動能，因為大腦會自己補上接下來的動作。翻頁動畫是我補的例子，簡報用的是閃卡、火車、跑馬燈。',
+m:['跑馬燈的燈泡沒有移動，看起來卻在跑，這是？','似動現象','運動後效','暗適應','反轉錯覺']},
+{q:'請解釋「視覺後效」？',w:'第 12 週',f:'after',s:'視覺後效是指持續觀看某個刺激一段時間後，會影響接下來看到的東西。常見的有運動後效（看瀑布後，靜止的東西好像在動）、色彩後效（看紅色後出現青綠色殘像），以及形狀與大小後效。',
+p:[['持續觀看某個刺激一段時間',['持續','長時間','一段時間','久']],['影響後續的知覺',['後續','接下來','之後','影響']],['運動後效：瀑布、電扇',['運動後效','瀑布','電扇','風扇']],['色彩後效：互補色殘像',['色彩後效','互補','補色','殘像']],['形狀／大小後效',['形狀','大小']]],
+n:'原因是視覺疲勞後的補償。和似動現象分清楚：似動是「當下」把靜止看成動，後效是「看完之後」的影響。',
+m:['盯著瀑布一陣子，再看旁邊的岩石覺得它在往上動，這是？','運動後效','似動現象','色彩後效','大小恆常']},
+{q:'什麼是「史楚普效應」？',w:'第 13 週',f:'stroop',s:'史楚普效應是指當文字的意思與文字的顏色互相衝突時，要說出顏色的反應會變慢或出錯。這是因為大腦處理文字比處理顏色快，讀字已經自動化，會干擾顏色的判斷。',
+p:[['文字意思與顏色衝突（不一致）',['衝突','不一致','不同','矛盾']],['反應變慢或出錯',['變慢','慢','出錯','錯誤']],['處理文字比顏色快、讀字是自動的',['文字處理','快於','比較快','更快','自動','較快']],['舉例：用藍色寫「紅」',['紅','藍','綠']]],
+n:'第 14 週也把它當作注意力干擾的例子：語意干擾了顏色判斷。',
+m:['史楚普效應發生的主要原因是？','文字處理比顏色快而自動','顏色處理比文字快而自動','錐狀細胞疲勞產生殘像','雙眼影像不同產生競爭']},
+{q:'什麼是視覺訊息的「早期過濾」與「晚期過濾」？',w:'第 14 週',s:'注意力資源有限，會像過濾器一樣篩選訊息。早期過濾發生在語意處理之前，沒注意的訊息不會被理解，比較省資源。晚期過濾發生在語意處理之後、做出反應之前，沒注意的訊息仍會被理解，比較耗資源，例如吵雜中聽到自己的名字。',
+p:[['注意力資源有限，需要過濾',['有限','資源','篩選']],['早期：語意處理「之前」過濾',['語意處理前','語意之前','處理之前','語意處理之前','理解之前']],['早期：未注意的訊息不處理語意，省資源',['省','不處理','不會被理解','不辨識']],['晚期：語意處理「之後」、反應之前',['語意處理後','語意之後','處理之後','語意處理之後','反應前','反應之前']],['晚期：未注意的訊息仍處理語意，例如自己的名字',['名字','仍','還是會']]],
+n:'設計應用：早期過濾靠色彩、對比、空間搶注意；晚期過濾則提醒我們，背景的潛在語意也會影響觀眾。',
+m:['在吵雜的聚會中仍聽到別人叫你的名字，支持哪個說法？','晚期過濾','早期過濾','感覺適應','定錨效應']},
+{q:'什麼是「感覺記憶」、「短期記憶」與「長期記憶」？',w:'簡報沒有，一般心理學補充',x:1,s:'感覺記憶是感官接收刺激後極短暫的保留，視覺約不到 1 秒，沒注意就消失。短期記憶是注意到之後暫時保存的訊息，約 15–30 秒，容量約 7±2 個單位。長期記憶是經過複習與理解後儲存的訊息，可維持數天到一輩子，容量幾乎沒有上限。',
+p:[['感覺記憶：極短暫（視覺約不到 1 秒），量大但很快消失',['感覺記憶','1秒','一秒','極短','瞬間']],['短期記憶：約 15–30 秒',['15','30','20','數十秒']],['短期記憶：容量有限，約 7±2',['7','七','容量有限']],['長期記憶：時間長、容量幾乎無限',['一輩子','永久','無限','很久','長時間']],['轉換：靠「注意」進入短期，靠「複習」進入長期',['注意','複習','重複','複誦']]],
+n:'平台上沒有第 15 週（12/17）的簡報，老師的說法、數字可能不同，請跟同學的筆記核對。',
+m:['訊息要從短期記憶進入長期記憶，主要靠？','複習與理解','單純看一眼','感覺適應','早期過濾']}
+];
+// 複習寶典：t 標題, k 跳轉短名, w 出處, d 條目[名詞, 說明, 題號], c 比較表[標題, 表頭, ...列]
+const B=[
+{t:'要背的數字',k:'數字',w:'第 5、6、11 週',d:[
+['視覺認知五步驟','輸入 0.01–0.2 秒、感知 0.2–0.5 秒、注意 0.2–0.5 秒、意義建構 0.5–1 秒、記憶與回應 0.5–3 秒',6],
+['海報三階段','2 秒看主題、10 秒看主要資訊、1 分鐘看細節',7],
+['主視眼','約 65–70% 的人是右眼',12],
+['感官訊息比重','視覺 80–90%、聽覺 5–10%、觸覺 3–5%、嗅覺 2–3%、味覺 1–2%'],
+['絕對閾值的例子','黑暗中看見 50 公尺外的燭光',9],
+['差異閾值的例子','1200 元降到 799 元有感，降到 1180 元無感',9]]},
+{t:'視覺心理學與認知',k:'基本概念',w:'第 1–2 週',d:[
+['視覺心理學','大腦如何將眼睛看到的東西，轉換成有意義的知覺。',1],
+['和認知心理學的關係','視覺是認知的第一步，認知解釋視覺處理的過程。',2],
+['「認」與「知」','認：刺激→編碼→辨識。知：經驗→解釋→反應選擇。所以看到不等於理解。'],
+['非注意盲視','專注做一件事時，會忽略明顯的東西。例如數傳球次數時沒看到大猩猩。重點：看見不等於注意到。'],
+['九點連線','要把線畫出框外才能解開。重點：限制常常是自己加上去的。'],
+['定錨效應','先接收到的訊息會影響後續判斷，不論對錯。例如原價 5000、特價 2000。視覺上會出現在大小、亮度與顏色、數值估計。',3],
+['四門相關學科','生理心理學（腦內生理事件）、發展心理學（不同年齡的變化）、社會心理學（個體與群體）、人因工程學（人與機器、環境）。']],
+c:[['由上而下與由下而上','比較|由上而下|由下而上','來源|內在：知識、經驗、期望、目標|外在：感官接收到的訊息','方式|用已知去解釋看到的|從細節一步步組合','例子|認出熟人、一見鍾情|辨認陌生人、日久生情']],cq:4},
+{t:'讓別人看懂你的想法',k:'格式塔',w:'第 3–4 週、第 12 週',d:[
+['6 個方法','視覺化、格式塔原則、視覺強調與層級、文字加圖像、隱喻與具象化、互動與即時回饋。'],
+['選對圖表','長條圖比高低，圓餅圖看占比，散點圖看關聯。流程圖幫助理解步驟，心智圖幫助發散想法。'],
+['雙重編碼','文字加上圖像，比只有文字更容易理解和記住（Paivio）。'],
+['視覺層級','標題大於副標，副標大於內文。主色控制在 4–5 種，避免雜訊。'],
+['格式塔 7 原則','接近、相似、連續、閉合、對稱與秩序、共同命運、圖地關係。核心是「整體大於部分之和」。',5],
+['完形 7 原則','圖地、相似、連續、封閉、接近、共同動作、有意義。大腦會自動把零散元素組織成有意義的整體。',15],
+['Logo 例子','FedEx 的箭頭、家樂福的 C 都靠圖地關係；NVIDIA 用了局部優先、圖地和相似。']],
+c:[['格式塔與完形的清單差在哪','比較|格式塔（第 5 題）|完形（第 15 題）','共同的 6 個|接近、相似、連續、閉合、共同命運、圖地|接近、相似、連續、封閉、共同動作、圖地','不同的 1 個|對稱與秩序|有意義']]},
+{t:'大腦怎麼處理畫面',k:'大腦與感官',w:'第 4–5 週',d:[
+['五個步驟','視覺輸入→感知處理（形狀、顏色、動態）→注意選擇→意義建構（經驗、文化）→記憶與回應（判斷、情感）。',6],
+['硬體與軟體','硬體是神經網絡，軟體是認知歷程。神經細胞是傳訊的最小單位。'],
+['感覺與動作皮質','感覺皮質負責接收，動作皮質負責輸出。愈常用的部位，占的區塊愈大。'],
+['四種腦波','β：專心、推理、緊張。α：清醒而放鬆。θ：淺眠、潛意識。δ：熟睡、恢復體力。頻率由高到低。'],
+['感官與知覺','感官是接收刺激，知覺是大腦的解釋，會受經驗影響。'],
+['眼睛構造','瞳孔控制進光量，中央窩最靈敏，視神經盤是盲點。'],
+['感覺適應','持續接受相同刺激，敏感度會降低。5 種：圖案變模糊或消失、暗適應、明適應、補色殘像、眼鏡適應。',8]]},
+{t:'錯覺與閾值',k:'錯覺與閾值',w:'第 6 週',d:[
+['動態錯覺','靜止的圖看起來在動。成因：亮度對比、眼球微動、排列方向。'],
+['反轉錯覺','同一張圖有兩種看法輪流出現（雙穩態）。適合做雙重訊息。'],
+['水平錯覺','人會高估垂直方向的長度，所以字體設計需要補償。'],
+['顏色錯覺','同一個顏色受周圍影響看起來不同，例如棋盤陰影。暖色和亮色看起來前進，冷色和暗色看起來後退。'],
+['感覺閾值','能夠偵測到刺激的最低強度。',9],
+['韋伯－費希納定律','刺激的改變要達到一定比例才會被察覺，可以理解為差異閾值。']],
+c:[['絕對閾值與差異閾值','比較|絕對閾值|差異閾值','問的是|有沒有看到|看不看得出不同','定義|剛好察覺刺激存在的最小量|剛好察覺差異的最小改變量','海報應用|訊息看得見|重點夠突出、降價有感','Logo 應用|看得到標誌|小改版低於它，大改版超過它']],cq:9},
+{t:'知覺的選擇與恆常',k:'知覺',w:'第 10–11 週',d:[
+['知覺的選擇','受經驗與心理傾向（心向）影響，在刺激出現前就有預設，所以會選擇性地注意和解釋。例如燭台與側臉圖。',10],
+['容易被看成「圖」的','位在視野下方、對稱、較小、垂直或水平、較有意義。'],
+['知覺恆常性','距離、角度、光線改變，仍覺得物體特性不變。類型有形狀、大小、色彩、亮度、方向等。',11],
+['過度補償變成錯覺','鐵軌錯覺（龐佐）：遠的線看起來較長。繆勒－萊爾錯覺：箭頭方向讓等長的線看起來不同。'],
+['主視眼','大腦定位與聚焦時主要依賴的眼睛。影響深度判斷、注意焦點、構圖偏好、左右視野差異、身體協調。',12],
+['立體視野','雙眼視野重疊產生深度。平面上用透視、層次、陰影做出立體感。',13],
+['空間錯覺','月亮在地平線看起來較大；艾姆斯房間讓人的大小看起來不合理。'],
+['直接知覺','經驗累積後一眼就懂，例如門把該推還是拉。介面設計要做到一看就會用。']],
+c:[['原型比對與特徵比對','比較|原型比對|特徵比對','方式|和典型代表比整體|逐一核對特徵','例子|企鵝不會飛，仍認得是鳥|看筆畫認出字母 E']]},
+{t:'整體、動感與後效',k:'整體與動感',w:'第 12 週',d:[
+['似動現象','靜止的東西看起來在動。分離的刺激依序出現，被知覺成連續運動。例如跑馬燈、並列的火車。',16],
+['視覺後效','持續觀看後，影響接下來看到的東西。運動後效：瀑布、電扇。色彩後效：互補色殘像。另有形狀與大小後效。',17],
+['建構知覺','訊息不完整時，用經驗和前後脈絡補上。']],
+c:[['整體優先與局部優先','比較|整體優先|局部優先','順序|先整體，再細節|先細節，再整體','優點|一致、有層級、適合複雜資訊|有特色、有創意、多變化','應用|網頁網格、品牌、海報|圖標、插畫、微互動'],['似動現象與視覺後效','比較|似動現象|視覺後效','何時發生|觀看的當下|看完之後','例子|跑馬燈|看完瀑布，岩石像在動']],cq:14},
+{t:'注意力',k:'注意力',w:'第 13–14 週',d:[
+['四種特性','選擇性、集中性、轉移性、分配性。'],
+['設計上的五種應用','吸引（對比、留白）、引導（層級、動線）、維持（一致性）、切換（分頁、卡片）、避免分散（減少顏色和字體）。'],
+['促發與舌尖現象','促發：不自主地被吸引，例如閃爍的紅燈。舌尖：明明知道卻說不出來。'],
+['史楚普效應','字義和顏色衝突時，說出顏色會變慢或出錯，因為文字處理比顏色快。',18],
+['改變視盲','兩張圖有差異卻找不到，因為注意力無法一次分配到所有區域。'],
+['海報的五種干擾','字體太多、顏色太多或對比太高、背景和文字重疊、沒有層級、元素太多。'],
+['影響視覺注意的因素','外在：顯著性、對比、動態、位置、複雜度。內在：目標、經驗、動機與情緒、疲勞。']],
+c:[['早期過濾與晚期過濾','比較|早期過濾|晚期過濾','時間點|語意處理之前|語意處理之後、反應之前','沒注意的訊息|不處理語意|仍會處理語意','資源|較省|較耗','例子|用色彩、對比先搶注意|吵雜中聽到自己的名字'],['自動注意力與控制注意力','比較|自動|控制','特徵|快速、省力、可同時做多件|費時、耗資源、一次一件','海報做法|高對比色、大圖、人臉|層級、動線、留白、圖文配合'],['習慣與適應','比較|習慣|適應','層面|認知|感覺、生理','速度|較慢|較快','恢復|有變化就會重新注意|刺激中斷或休息後恢復']],cq:19},
+{t:'三種記憶',k:'記憶',w:'平台上的簡報沒有，一般心理學補充，請核對 12/17 筆記',c:[['感覺、短期、長期','記憶|多久|容量','感覺記憶|極短，視覺約不到 1 秒|很大，但很快消失','短期記憶|約 15–30 秒|約 7±2 個單位','長期記憶|數天到一輩子|幾乎沒有上限']],cq:20,d:[
+['怎麼轉換','感覺記憶經過「注意」進入短期記憶，再經過「複習」進入長期記憶。',20]]}
+];
+// 番茄老師：[小知識, 比如說（取自簡報的例子）, 對應題號]
+const TIPS=[
+['看見不等於注意到。眼睛有收到畫面，大腦不一定有處理。','大猩猩實驗：專心數傳球次數的人，很多都沒發現有大猩猩走過去。'],
+['視覺心理學的主角是大腦：它把看到的東西變成有意義的知覺。','上課看同一張照片、同一個 Logo，每個人寫下的聯想都不一樣。',1],
+['視覺是認知的第一步，後面的理解要靠認知來解釋。','在台北車站看指標：先看見箭頭和文字，再靠經驗判斷該往哪裡走。',2],
+['最先看到的訊息會變成錨點，影響後面的判斷。','啤酒只有 1.80 和 2.50 元時，80% 的人選 2.50；多了 1.60 元那款，80% 的人就改選 1.80。',3],
+['由上而下是用經驗去猜，由下而上是從細節慢慢拼。','把「Happy pirthday」直接讀成生日快樂，是由上而下；第一次看到「招財進寶」合體字，要一個一個部件拆開看，是由下而上。',4],
+['格式塔的核心：整體大於部分之和。大腦會自動幫你分組。','介面上同樣是藍色的按鈕，你會覺得功能也一樣，這是相似性。魯賓之杯則是圖地關係。',5],
+['視覺認知五步驟：輸入、感知、注意、意義建構、記憶與回應。','看一張海報，0.01–0.2 秒畫面先進到眼睛，要到 0.5–1 秒才開始懂它的意思，最後才是記住和做決定。',6],
+['好海報要過三關：第一印象、短暫停留、深入閱讀。','期中海報「我的大學生活」：2 秒看出主題，10 秒看到主要資訊，60 秒讀完細節。',7],
+['同樣的刺激一直出現，感官就會變遲鈍，這是感覺適應。','APP 的通知紅點看久了就沒感覺，所以設計上會改用動態提醒，或換個樣子出現。',8],
+['絕對閾值是「有沒有感覺到」，差異閾值是「有沒有感覺到不同」。','黑暗中剛好看見 50 公尺外的燭光，是絕對閾值。1200 元降到 1180 元沒感覺，降到 799 元才有感，是差異閾值。',9],
+['我們會依經驗和心理預設，選擇要看什麼。','圖地反轉的那張圖：先注意中間就看到燭台，先注意兩邊就看到側臉。',10],
+['距離、角度、光線變了，我們仍覺得東西沒變，這是知覺恆常性。','補償過頭就變成錯覺：鐵軌錯覺裡兩條線一樣長，遠的那條卻看起來比較長。',11],
+['主視眼是大腦定位和聚焦時比較依賴的那隻眼睛，多數人是右眼。','用手圍一個圈看遠處的東西，輪流閉眼，東西還留在圈裡的那隻就是主視眼。',12],
+['雙眼視野重疊的地方會產生立體感，平面設計則用透視、層次、陰影來模擬。','鴿子的視野約 300 度，立體視野卻最小；人看得沒那麼廣，立體視野反而最大。',13],
+['整體優先是先看到大輪廓，局部優先是先被細節抓住。','小字密密排成的 H，先看到大 H；排得鬆，就先看到一個個小字。Apple 官網走的是整體優先。',14],
+['完形原則：大腦會自動把零散的東西組成有意義的整體。','FedEx 字母之間藏著箭頭，家樂福的標誌藏著一個 C。',15],
+['似動現象：東西其實沒動，看起來卻在動。','跑馬燈的燈泡沒有移動；並排的火車開走時，你會以為是自己這班在動。',16],
+['視覺後效：看久了某個東西，會影響接下來看到的。','盯著瀑布或轉動的電扇一陣子，再看靜止的東西，會覺得它也在動。',17],
+['史楚普效應：讀字太自動了，會干擾你說顏色。','用藍色寫的「紅」字，要你說出顏色，就會變慢或說錯。',18],
+['早期過濾是還沒理解就擋掉，晚期過濾是理解了才擋掉。','周圍很多人在講話，你本來沒在聽，卻聽到有人叫你的名字，就是晚期過濾。',19],
+['記憶分三層：感覺記憶一閃而過，短期記憶撐幾十秒，長期記憶可以很久。這題簡報沒有，要核對筆記。','簡訊驗證碼輸入完就忘，是短期記憶；自己的生日一直記得，是長期記憶。',20],
+['習慣是認知層面，適應是感官層面，別寫混。','每天經過的車聲和標語不再注意，是習慣；從亮處走進暗處，幾分鐘後才看得清楚，是適應。'],
+['同一個顏色，會因為旁邊的顏色和光影而看起來不一樣。','棋盤陰影那張圖：A 格和 B 格其實是同一個灰色。'],
+['改變視盲：畫面有變化，你卻沒發現，因為注意力不夠分給每個地方。','玩「大家來找碴」，兩張圖來回看了好久還是少一個。'],
+['直接知覺：經驗累積夠了，一眼就知道怎麼用。','看到椅子就知道可以坐，看到門把就知道要推還是拉。'],
+['促發現象：有些刺激會讓你不由自主地注意它。','閃爍的紅燈、地震警報、會動的廣告，你不想看也會看過去。'],
+['舌尖現象：明明知道，卻一時說不出來。','考試時如果卡住，先寫下你記得的關鍵詞，再回頭補完整。'],
+['注意力可以自動化，熟練之後幾乎不費力。','騎車時還能看風景；也因為太自動，出門後常常想不起來有沒有鎖門。']
+];
+const PEP=[
+['加油！你已經在練習了。','用自己的話把答案寫出來，比一直重看簡報更容易記住。'],
+['還記得九點連線嗎？限制常常是自己加上去的。','別先告訴自己「這題我不會」，先寫一個關鍵詞，後面就會跟著出來。'],
+['緊張很正常，先深呼吸一次。','拿到考卷先看完所有題目，從最有把握的開始寫。'],
+['不用一次記住 20 題。','先挑一題練到會，標成「會了」，再換下一題。一題一題來就好。'],
+['寫錯沒關係，現在錯就是賺到。','把「還不熟」的題目勾起來再練一次，考試時就會認得它。'],
+['視覺認知的最後一步是「記憶與回應」。','你前面都看過、想過了，現在只差把它寫出來。老師相信你可以！'],
+['累了就休息一下，注意力資源是有限的。','起來走一走、喝口水，回來再練三題，效果會更好。'],
+['今晚記得好好睡覺。','睡飽再上考場，比熬夜多看一遍更有用。'],
+['答案不用跟簡報一字不差。','寫出定義，再加一個例子，就很完整了。例子忘了就來點我！'],
+['你比你以為的更熟。','標題看一眼就想得到例子的那幾題，就是你已經會的。']
+];
+const $=i=>document.getElementById(i),KEY='vp-final-v1';
+const F={
+ebb:()=>{const c=(x,r,R,n)=>Array.from({length:n},(_,k)=>{const a=k*2*Math.PI/n;return`<circle cx="${x+R*Math.cos(a)}" cy="${100+R*Math.sin(a)}" r="${r}" fill="#9a9a9a"/>`}).join('')+`<circle cx="${x}" cy="100" r="20" fill="#d81e1e"/>`;return`<svg viewBox="0 0 440 200" role="img" aria-label="兩個一樣大的紅圓，被大小不同的灰圓包圍">${c(110,26,64,6)}${c(330,9,36,8)}</svg><figcaption>兩個紅圓一樣大。周圍的圓成了比較基準，所以左邊看起來比較小。</figcaption>`},
+time:()=>[['視覺輸入',.01,.2],['感知處理',.2,.5],['注意選擇',.2,.5],['意義建構',.5,1],['記憶與回應',.5,3]].map(([a,b,c])=>`<div class="t"><b>${a}</b><div><i style="margin-left:${b/3*100}%;width:${(c-b)/3*100}%"></i></div><span>${b}–${c} 秒</span></div>`).join('')+'<figcaption>橫條位置代表時間，全長 3 秒。</figcaption>',
+ponzo:()=>`<svg viewBox="0 0 440 210" role="img" aria-label="鐵軌錯覺：兩條一樣長的紅線"><path d="M90 205L195 10M350 205L245 10" stroke="#141414" stroke-width="5"/>${[190,150,115,85,60,38].map(y=>{const d=(205-y)*105/195;return`<path d="M${80+d} ${y}H${360-d}" stroke="#aaa" stroke-width="3"/>`}).join('')}<path d="M170 48H270M170 172H270" stroke="#d81e1e" stroke-width="11"/></svg><figcaption>兩條紅線一樣長。大腦把上面那條當成比較遠，自動補償後看起來比較長。</figcaption>`,
+nav:()=>{const h=(x,g,s)=>{let o='';for(let r=0;r<7;r++)for(let c=0;c<5;c++)if(c==0||c==4||r==3)o+=`<text x="${x+c*g}" y="${26+r*g}" font-size="${s}" font-weight="900" text-anchor="middle" fill="#141414">S</text>`;return o};return`<svg viewBox="0 0 440 200" role="img" aria-label="小 S 排成的大 H，一密一疏">${h(50,18,21)}${h(240,27,12)}</svg><figcaption>左邊排得密，先看到大 H（整體優先）。右邊排得鬆，比較容易注意到小 S（局部優先）。</figcaption>`},
+prox:()=>`<svg viewBox="0 0 440 90" role="img" aria-label="十個圓依距離分成四組">${[[30,60],[130,160,190],[260,290],[350,380,410]].flat().map(x=>`<circle cx="${x}" cy="45" r="12" fill="#d81e1e"/>`).join('')}</svg><figcaption>你看到的是 4 組，不是 10 個圓：接近原則。</figcaption>`,
+after:()=>`<svg viewBox="0 0 440 180" role="img" aria-label="左邊紅圓，右邊空白，各有一個黑點"><circle cx="110" cy="90" r="75" fill="#e81010"/><circle cx="110" cy="90" r="4"/><circle cx="330" cy="90" r="4"/></svg><figcaption>試試看：盯著紅圓中間的黑點 20 秒，再看右邊的黑點，會浮出青綠色的圓。</figcaption>`,
+stroop:()=>`<div class="st"><span style="color:#1257d6">紅</span><span style="color:#d81e1e">綠</span><span style="color:#0a7f3f">藍</span><span style="color:#8a5a00">紅</span><span style="color:#1257d6">綠</span><span style="color:#d81e1e">藍</span></div><figcaption>試試看：快速說出每個字的「顏色」，不要唸字。</figcaption>`};
+const fresh=()=>({mode:'write',i:0,only:false,ans:{},chk:{},mark:{},open:{},z:null});
+let S=fresh();
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const newQuiz=ids=>({ids:shuf(ids),o:ids.reduce((r,i)=>(r[i]=shuf([1,2,3,4]),r),{}),at:0,pick:{}});
+const src=q=>q.x?`<p class="note warn">這題平台上的簡報沒有，以下是一般心理學的說法。</p>`:`<p class="note">出處：${q.w}簡報</p>`;
+function grid(){
+ $('grid').innerHTML=Q.map((q,i)=>`<button data-i="${i}" class="${S.mark[i]||''}" ${i==S.i?'aria-current="true"':''} aria-label="第 ${i+1} 題${S.mark[i]=='ok'?'，會了':S.mark[i]=='no'?'，還不熟':''}">${i+1}</button>`).join('');
+ const v=Object.values(S.mark),k=v.filter(x=>x=='ok').length,n=v.length-k;
+ $('prog').textContent=k==20?'20 題全部會了':`會了 ${k} 題，還不熟 ${n} 題，沒練過 ${20-k-n} 題`;
+}
+function key(){
+ const q=Q[S.i],o=S.open[S.i];$('key').hidden=!o;$('show').textContent=o?'收起答案':'對答案';if(!o)return;
+ const c=S.chk[S.i]||[];
+ $('keybody').innerHTML=`<h3>參考答案</h3><p class="model">${q.s}</p><h3>你寫到幾個重點？</h3><ul class="pts">${q.p.map((p,k)=>`<li><label><input type="checkbox" id="p${k}" data-k="${k}" ${c[k]?'checked':''}><span>${p[0]}</span></label></li>`).join('')}</ul><p class="note">自動打勾只看關鍵詞，不準的話自己改。</p>${q.f?`<figure class="fig" style="margin-inline:0">${F[q.f]()}</figure>`:''}<p class="note">${q.n}</p>${src(q)}`;
+}
+function write(){$('num').textContent=`第 ${S.i+1} 題`;$('ques').textContent=Q[S.i].q;$('ans').value=S.ans[S.i]||'';$('only').checked=S.only;grid();key()}
+function step(d){let n=S.i;for(let k=0;k<20;k++){n=(n+d+20)%20;if(!S.only||S.mark[n]!='ok')break}to(n)}
+function to(i){quiet();S.i=i;S.open[i]=false;save();write();$('v-write').scrollIntoView({block:'start'})}
+function auto(){const t=(S.ans[S.i]||'').replace(/\s/g,'').toLowerCase();S.chk[S.i]=Q[S.i].p.map(p=>p[1].some(k=>t.includes(k.toLowerCase())))}
+function quiz(){
+ const z=S.z||(S.z=newQuiz(Q.map((_,i)=>i))),N=z.ids.length;
+ const good=z.ids.filter(i=>z.pick[i]==1).length;
+ if(z.at>=N){
+  const bad=z.ids.filter(i=>z.pick[i]!=1);
+  $('qn').textContent='做完了';$('qq').textContent=`答對 ${good} 題，共 ${N} 題`;$('opts').innerHTML='';
+  $('fb').innerHTML=(bad.length?`<p>這幾題再看一次：</p><ul class="miss">${bad.map(i=>`<li>${Q[i].q}</li>`).join('')}</ul>`:'<p>全對。接著用簡答練習，確認自己寫得出來。</p>')+`<div class="row">${bad.length?'<button class="go" data-a="bad">只重做錯的</button>':''}<button data-a="again">全部重來</button></div>`;return}
+ const i=z.ids[z.at],m=Q[i].m,p=z.pick[i];
+ $('qn').textContent=`${z.at+1}／${N}，目前答對 ${good} 題`;$('qq').textContent=m[0];
+ $('opts').innerHTML=z.o[i].map(k=>`<button data-k="${k}" ${p?'disabled':''} class="${p?(k==1?'right':k==p?'wrong':''):''}">${m[k]}</button>`).join('');
+ $('fb').innerHTML=p?`<p><b>${p==1?'答對了。':'答錯了，正解是「'+m[1]+'」。'}</b>${Q[i].s}</p><button class="go" data-a="next">${z.at+1<N?'下一題':'看結果'}</button>`:'';
+}
+function mode(m){quiet();S.mode=m;for(const k of['book','write','quiz','all']){$('v-'+k).hidden=k!=m;$('t-'+k).setAttribute('aria-pressed',k==m)}if(m=='write')write();if(m=='quiz')quiz();save()}
+$('all').innerHTML=Q.map((q,i)=>`<article><h3>${i+1}. ${q.q}</h3><p>${q.s}</p><ul>${q.p.map(p=>`<li>${p[0]}</li>`).join('')}</ul><small>${q.x?'簡報沒有這題，一般心理學補充，請核對 12/17 筆記':'出處：'+q.w+'簡報'}</small></article>`).join('');
+let deck=[],cur=-1;
+const quiet=()=>{if($('say').hidden)return;$('say').hidden=true;pose('rest')};
+const now=()=>S.mode=='write'?(S.open[S.i]?0:S.i+1):S.mode=='quiz'&&S.z&&S.z.at<S.z.ids.length&&!S.z.pick[S.z.ids[S.z.at]]?S.z.ids[S.z.at]+1:0;
+let peps=[],told=0;
+const paint=(h,n)=>{$('talk').innerHTML=h;$('say').hidden=false;$('say').style.background=['#fffdf7','#faf3d0','#e9fbc9','#fbe3da'][n%4]};
+function pep(){
+ if(!peps.length)peps=shuf(PEP.map((_,i)=>i));const k=peps.pop();cur=-1;told=0;
+ paint(`<p><b>${PEP[k][0]}</b>${PEP[k][1]}</p>`,k);$('topic').hidden=true;cheer();
+}
+function tip(first){
+ const n=now(),bad=t=>n&&(t[2]==n||(n==5||n==15)&&(t[2]==5||t[2]==15));
+ let k=-1;
+ if(first&&S.mode=='write'&&S.open[S.i])k=TIPS.findIndex(t=>t[2]==S.i+1);
+ if(k<0){if(!deck.some(i=>!bad(TIPS[i])&&i!=cur))deck=shuf(TIPS.map((_,i)=>i));k=deck.find(i=>!bad(TIPS[i])&&i!=cur)}
+ deck=deck.filter(i=>i!=k);cur=k;const t=TIPS[k];
+ paint(`<p>${t[0]}</p><p><b>比～如～說～</b>${t[1]}</p>`,k);
+ $('topic').hidden=!t[2];$('topic').textContent=`練第 ${t[2]} 題`;
+}
+// 番茄老師動態：每個參數都是彈簧，pose() 只改目標值
+const calm=matchMedia('(prefers-reduced-motion:reduce)'),P={};
+for(const[k,sp,dm]of[['l',90,13],['r',90,13],['m',110,17],['t',260,20],['lean',60,9],['gx',120,20]])P[k]={x:0,v:0,to:0,sp,dm};
+let act='rest',since=0,hop=0,hv=0,sq=0,sv=0,blinkAt=2,lookAt=3,last=0,T=0,raf=0,back;
+const pol=(a,b,p)=>{const L=(u,w)=>u+(w-u)*p;return[L(a[0],b[0])*Math.PI/180,L(a[1],b[1])]};
+function limb(id,p,w){
+ const x=107+15*p,y=645+43*p,pt=(a,b)=>{const[t,d]=pol(a,b,p),u=t+w*Math.PI/180;return[x+d*Math.cos(u),y+d*Math.sin(u)]};
+ const o=pt([104,76],[225,80]),c=pt([111,212],[219,186]),e=pt([98.5,285],[231.8,178]);
+ $(id+'f').setAttribute('d',`M${o}Q${c} ${e}`);
+ $(id+'s').setAttribute('transform',`translate(${x} ${y}) rotate(${14+121*p+w})`);
+}
+function draw(){
+ const w=act=='talk'?Math.sin(since*7)*13:act=='yay'?Math.sin(since*13)*14:0,s=sq+(calm.matches?0:Math.sin(T*2.1)*.007);
+ limb('l',P.l.x,w*P.l.x);limb('r',P.r.x,-w*P.r.x);
+ $('rb').setAttribute('opacity',P.m.x>.12?0:1);
+ $('mic').setAttribute('opacity',Math.max(0,Math.min(1,P.m.x*4-.3)));
+ $('mic').setAttribute('transform',`rotate(${-70*(1-P.m.x)+(act=='talk'?Math.sin(since*9)*1.5:0)} 790 655)`);
+ $('all0').setAttribute('transform',`translate(${442-442*(1-s*.7)} ${1010-1010*(1+s)-hop}) scale(${1-s*.7} ${1+s})`);
+ $('body').setAttribute('transform',`rotate(${P.lean.x+(calm.matches?0:Math.sin(T*1.3)*.8)} 442 890)`);
+ const b=T-blinkAt,sh=b>0&&b<.16?Math.max(.08,Math.abs(b-.08)/.08):1,joy=act=='yay';
+ $('eyes').setAttribute('visibility',joy?'hidden':'inherit');$('grin').setAttribute('visibility',joy?'inherit':'hidden');
+ $('e1').setAttribute('transform',`translate(${389+P.gx.x} 585) scale(1 ${sh})`);$('e2').setAttribute('transform',`translate(${635+P.gx.x} 576) scale(1 ${sh})`);
+ $('ton').setAttribute('y',564+36*Math.max(0,Math.min(1.1,P.t.x)));
+}
+function pose(a){
+ act=a;since=0;clearTimeout(back);
+ P.l.to=a=='rest'||a=='hold'?0:1;P.r.to=a=='yay'?1:0;P.m.to=a=='talk'||a=='hold'?1:0;P.t.to=a=='yay'?1:0;P.lean.to=0;
+ if(a=='talk')back=setTimeout(()=>{pose('hold')},3000);
+ if(a=='yay')back=setTimeout(()=>{pose($('say').hidden?'rest':'hold')},2200);
+ if(calm.matches){for(const k in P)P[k].x=P[k].to;draw()}
+}
+function tick(n){
+ raf=requestAnimationFrame(tick);
+ if(act=='rest'&&n-last<30)return;
+ let dt=Math.min(.05,(n-last)/1000);last=n;T+=dt;since+=dt;
+ if(act=='talk'){P.lean.to=Math.sin(since*4.5)*3.5;P.t.to=since<2.6?Math.max(0,Math.sin(since*17))*.9:0}
+ if(act=='yay'){P.lean.to=Math.sin(since*7)*4;if(hop==0&&hv==0&&since<1.5){hv=620;sv=2.2}}
+ if(T>blinkAt+.16)blinkAt=T+2.2+Math.random()*3;
+ if(T>lookAt){P.gx.to=act=='rest'?[0,0,-9,7][Math.random()*4|0]:0;lookAt=T+1.5+Math.random()*3}
+ for(let i=0;i<4;i++){const h=dt/4;
+  for(const k in P){const p=P[k];p.v+=((p.to-p.x)*p.sp-p.v*p.dm)*h;p.x+=p.v*h}
+  if(hv||hop){hv-=2600*h;hop+=hv*h;if(hop<=0){hop=0;hv=0;sv=-2.4}}
+  sv+=(-sq*220-sv*15)*h;sq+=sv*h}
+ draw();
+}
+const run=v=>{cancelAnimationFrame(raf);raf=0;draw();if(v&&!calm.matches){last=performance.now();raf=requestAnimationFrame(tick)}};
+const talk=()=>{sv=1.6;pose('talk')},cheer=()=>{pose('yay')};
+const rest=v=>{S.rest=v;$('face').hidden=v;$('call').hidden=!v;if(v)quiet();run(!v);save()};
+$('face').onclick=()=>{if($('say').hidden){tip(true);talk()}else quiet()};
+$('more').onclick=()=>{if(++told>3)pep();else{tip();talk()}};$('pep').onclick=pep;$('hush').onclick=()=>{quiet();$('face').focus()};
+$('topic').onclick=()=>{const n=TIPS[cur][2];mode('write');to(n-1)};
+$('bye').onclick=()=>rest(true);$('call').onclick=()=>{rest(false);tip(true);talk()};
+const lnk=n=>n?`<button class="lnk" data-q="${n}">練第 ${n} 題</button>`:'';
+$('jump').innerHTML=B.map((b,i)=>`<button data-b="${i}">${b.k}</button>`).join('');
+$('book').innerHTML=B.map((b,i)=>`<section id="b${i}"><div class="in"><h2>${b.t}</h2><p class="wk">${b.w}</p>${(b.c||[]).map((c,j)=>`<table><caption>${c[0]} ${j?'':lnk(b.cq)}</caption>${c.slice(1).map((l,n)=>`<tr>${l.split('|').map((x,m)=>n&&m?`<td>${x}</td>`:`<th scope="${n?'row':'col'}">${x}</th>`).join('')}</tr>`).join('')}</table>`).join('')}<dl>${b.d.map(d=>`<div><dt>${d[0]}</dt><dd>${d[1]}</dd>${lnk(d[2])}</div>`).join('')}</dl></div></section>`).join('');
+$('jump').onclick=e=>{const b=e.target.dataset.b;if(b)$('b'+b).scrollIntoView({block:'start'})};
+$('book').onclick=e=>{const n=e.target.dataset.q;if(n){mode('write');to(n-1)}};
+for(const k of['book','write','quiz','all'])$('t-'+k).onclick=()=>mode(k);
+$('grid').onclick=e=>{const b=e.target.closest('button');if(b)to(+b.dataset.i)};
+$('ans').oninput=e=>{S.ans[S.i]=e.target.value;save()};
+const toggle=()=>{S.open[S.i]=!S.open[S.i];if(S.open[S.i])auto();save();key();if(S.open[S.i])$('key').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('show').onclick=toggle;
+$('ans').onkeydown=e=>{if(e.key=='Enter'&&(e.ctrlKey||e.metaKey)&&!e.isComposing){e.preventDefault();toggle()}};
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('rand').onclick=()=>{let a=Q.map((_,i)=>i).filter(i=>i!=S.i&&(!S.only||S.mark[i]!='ok'));if(a.length)to(a[Math.random()*a.length|0])};
+$('only').onchange=e=>{S.only=e.target.checked;save()};
+$('keybody').onchange=e=>{const k=e.target.dataset.k;if(k){(S.chk[S.i]||=[])[k]=e.target.checked;save()}};
+$('ok').onclick=()=>{S.mark[S.i]='ok';step(1);cheer()};$('no').onclick=()=>{S.mark[S.i]='no';step(1)};
+$('opts').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const z=S.z;z.pick[z.ids[z.at]]=+b.dataset.k;save();quiz();if(z.pick[z.ids[z.at]]==1)cheer();$('fb').querySelector('button').focus()};
+$('fb').onclick=e=>{const a=e.target.dataset.a,z=S.z;if(!a)return;quiet();if(a=='next')z.at++;else S.z=newQuiz(a=='bad'?z.ids.filter(i=>z.pick[i]!=1):Q.map((_,i)=>i));save();quiz();$('v-quiz').scrollIntoView({block:'start'})};
+const ask=v=>{$('sure').hidden=!v;$('reset').hidden=v};
+$('reset').onclick=()=>ask(true);$('nope').onclick=()=>ask(false);$('yes').onclick=()=>{S=fresh();ask(false);mode('write');rest(false)};
+const start=d=>{let o=d&&d.ans?d:null;if(!o)try{o=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(o&&o.ans)S={...fresh(),...o};mode(S.mode);rest(!!S.rest)};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
